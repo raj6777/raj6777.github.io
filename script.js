@@ -5,7 +5,7 @@ document.addEventListener('DOMContentLoaded', () => {
         {
             role: "Android/Flutter Developer (Full-time)",
             company: "Albiorix Technology Pvt. Ltd.",
-            date: "Jan 2024 - Present",
+            date: "Jan 2024 - Dec 2025",
             details: [
                 "Engineered an event management platform featuring real-time interactive maps and advanced filtering capabilities.",
                 "Developed an intelligent pet care application with comprehensive tracking modules and automated reminder systems.",
